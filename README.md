@@ -31,4 +31,8 @@ Like `npm start` / `yarn start`, but also attempts to open your app on a connect
 <br />
 
 💙 If you like this project, give it a ⭐ and share it with friends!
+<img width="206" height="422" alt="image" src="https://github.com/user-attachments/assets/a1bd4eea-c751-49d5-b716-84cc16818478" />
+<img width="206" height="422" alt="image" src="https://github.com/user-attachments/assets/43ddcb88-60f8-4788-882a-da330add7913" />
+
+
 
